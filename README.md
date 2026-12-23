@@ -62,12 +62,6 @@ The workflow consists of the following nodes:
 3. Ask follow-up questions—the assistant will keep the context of your session using Simple Memory.
 
 ---
-
-## Screenshot
-
-![Workflow Screenshot](<img width="1394" height="814" alt="Screenshot (24)" src="https://github.com/user-attachments/assets/fcd82b07-8932-48cf-add5-3e5ab5df3ae4" />
-)
-
 ## License
 
 This project is open source and available under the [MIT License](LICENSE).
