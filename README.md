@@ -54,7 +54,7 @@ The workflow consists of the following nodes:
    - Once verified, toggle the workflow to **Active** / click **Publish**.
 
 ---
-
+https://github.com/haridass-7/student-research-assistant/blob/main/Screenshot%20(24).png
 ## Usage Example
 
 1. Open the chat window.
