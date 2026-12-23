@@ -65,7 +65,8 @@ The workflow consists of the following nodes:
 
 ## Screenshot
 
-![Workflow Screenshot](./screenshot.png)
+![Workflow Screenshot](<img width="1394" height="814" alt="Screenshot (24)" src="https://github.com/user-attachments/assets/fcd82b07-8932-48cf-add5-3e5ab5df3ae4" />
+)
 *(Replace `./screenshot.png` with the actual path to your screenshot in the repository.)*
 
 ---
